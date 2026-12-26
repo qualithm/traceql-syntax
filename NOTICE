@@ -6,8 +6,14 @@ This module is a partial fork of the TraceQL parser packages from Grafana Tempo:
   only), `pkg/regexp`, `pkg/collector`, and trimmed extracts of `pkg/util` and
   `pkg/util/log`.
 
-The original Tempo source is Copyright Grafana Labs and licensed under the
-Apache License, Version 2.0. See `LICENSE` for the full license text.
+The original Tempo source is Copyright Grafana Labs. Tempo licenses
+`pkg/tempopb` under the Apache License, Version 2.0, and the rest of what is
+copied here under the GNU Affero General Public License, version 3
+(AGPL-3.0-only), as its `LICENSING.md` says. This module as a whole is under
+AGPL-3.0-only. See `LICENSE` for the full license text, and
+`tempopb/LICENSE_APACHE2` for the Apache one.
+
+Versions up to 0.1.1 were published with the Apache License by mistake.
 
 This fork exists to provide a TraceQL parser without inheriting Tempo's
 server/distribution dependencies (`grafana/dskit`, the gRPC service stubs in
@@ -23,4 +29,4 @@ and unused transitive dependencies removed:
   shared `Logger`; the upstream `InitLogger`/`LevelFilter` helpers (which pulled
   in `grafana/dskit`) are omitted.
 
-Modifications by Qualithm to this fork are also released under Apache 2.0.
+Modifications by Qualithm to this fork are released under AGPL-3.0-only too.

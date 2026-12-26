@@ -19,7 +19,7 @@
 #   internal/collector/              (copy_dir)
 #   internal/util/errors.go          (cp)
 #   internal/util/traceid.go         (cp)
-#   LICENSE                          (cp from tempopb/LICENSE_APACHE2)
+#   LICENSE                          (cp)
 #
 # First-party / manually-reconciled paths (NEVER overwritten by this script; they
 # are held aside across the copy, so re-apply the strip by hand when bumping the
@@ -119,7 +119,7 @@ rewrite() {
 rewrite traceql tempopb internal
 
 # Refresh LICENSE from upstream.
-copy_file "$tempo/pkg/tempopb/LICENSE_APACHE2" "LICENSE"
+copy_file "$tempo/LICENSE" "LICENSE"
 
 # Tidy and report.
 go mod tidy
