@@ -9,8 +9,8 @@ for drift with `dx ci drift`). Run these before committing so CI passes on the f
 
 ```bash
 bash .claude/checks/images.sh
-test -z "$(gofmt -s -l ./*.go tempopb/pool.go internal/util/log/log.go | tee /dev/stderr)"   # first-party files only; vendored packages keep upstream style
-go mod tidy -diff                                                                            # fails on go.mod/go.sum drift; run `go mod tidy` to fix
+bash .claude/checks/gofmt.sh ./*.go tempopb/pool.go internal/util/log/log.go   # first-party files only; vendored packages keep upstream style
+go mod tidy -diff                                                              # fails on go.mod/go.sum drift; run `go mod tidy` to fix
 go vet ./...
 go build ./...
 python3 .claude/checks/ci-jobs.py --skip-ci-only coverage
