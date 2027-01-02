@@ -6,9 +6,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/prometheus/common/model"
 	"github.com/qualithm/trace-query-syntax/tempopb"
 	v1 "github.com/qualithm/trace-query-syntax/tempopb/common/v1"
+	"github.com/prometheus/common/model"
 )
 
 // Average over time aggregator

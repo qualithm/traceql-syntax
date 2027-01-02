@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/prometheus/common/model"
 	"github.com/qualithm/trace-query-syntax/tempopb"
+	"github.com/prometheus/common/model"
 )
 
 var noLabelsSeriesMapKey = SeriesMapKey{}

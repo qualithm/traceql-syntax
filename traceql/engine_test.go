@@ -16,9 +16,9 @@ import (
 	"go.yaml.in/yaml/v2"
 
 	"github.com/qualithm/trace-query-syntax/internal/collector"
-	"github.com/qualithm/trace-query-syntax/internal/util"
 	"github.com/qualithm/trace-query-syntax/tempopb"
 	v1 "github.com/qualithm/trace-query-syntax/tempopb/common/v1"
+	"github.com/qualithm/trace-query-syntax/internal/util"
 )
 
 func TestEngine_Execute(t *testing.T) {
