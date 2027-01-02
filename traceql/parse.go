@@ -8,7 +8,7 @@ import (
 	"text/scanner"
 
 	"github.com/go-kit/log/level"
-	"github.com/qualithm/traceql-syntax/internal/util/log"
+	"github.com/qualithm/trace-query-syntax/internal/util/log"
 )
 
 func init() {

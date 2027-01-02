@@ -15,10 +15,10 @@ import (
 	"github.com/stretchr/testify/require"
 	"go.yaml.in/yaml/v2"
 
-	"github.com/qualithm/traceql-syntax/internal/collector"
-	"github.com/qualithm/traceql-syntax/tempopb"
-	v1 "github.com/qualithm/traceql-syntax/tempopb/common/v1"
-	"github.com/qualithm/traceql-syntax/internal/util"
+	"github.com/qualithm/trace-query-syntax/internal/collector"
+	"github.com/qualithm/trace-query-syntax/internal/util"
+	"github.com/qualithm/trace-query-syntax/tempopb"
+	v1 "github.com/qualithm/trace-query-syntax/tempopb/common/v1"
 )
 
 func TestEngine_Execute(t *testing.T) {

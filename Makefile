@@ -19,7 +19,7 @@ test-race:
 
 fmt:
 	gofmt -s -w $(FIRST_PARTY)
-	command -v goimports >/dev/null && goimports -w -local github.com/qualithm/traceql-syntax $(FIRST_PARTY) || true
+	command -v goimports >/dev/null && goimports -w -local github.com/qualithm/trace-query-syntax $(FIRST_PARTY) || true
 
 lint:
 	go vet ./...

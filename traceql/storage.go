@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/qualithm/traceql-syntax/internal/util"
+	"github.com/qualithm/trace-query-syntax/internal/util"
 )
 
 type Operands []Static

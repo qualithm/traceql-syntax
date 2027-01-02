@@ -3,7 +3,7 @@ package traceqlsyntax_test
 import (
 	"testing"
 
-	"github.com/qualithm/traceql-syntax/traceql"
+	"github.com/qualithm/trace-query-syntax/traceql"
 )
 
 // Seeds span the grammar: spanset filters, intrinsics and scoped attributes,

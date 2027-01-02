@@ -13,12 +13,12 @@ import (
 	"time"
 
 	"github.com/go-kit/log/level"
-	"github.com/qualithm/traceql-syntax/tempopb"
-	commonv1proto "github.com/qualithm/traceql-syntax/tempopb/common/v1"
-	"github.com/qualithm/traceql-syntax/internal/util"
-	"github.com/qualithm/traceql-syntax/internal/util/log"
 	"github.com/prometheus/common/model"
 	"github.com/prometheus/prometheus/model/labels"
+	"github.com/qualithm/trace-query-syntax/internal/util"
+	"github.com/qualithm/trace-query-syntax/internal/util/log"
+	"github.com/qualithm/trace-query-syntax/tempopb"
+	commonv1proto "github.com/qualithm/trace-query-syntax/tempopb/common/v1"
 )
 
 const (

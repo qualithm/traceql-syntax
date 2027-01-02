@@ -269,7 +269,7 @@ jobs:
       - name: Split coverage into upstream profile
         run: |
           head -n1 coverage.out > coverage.upstream.out
-          grep -E '^github.com/qualithm/traceql-syntax/(traceql|tempopb|internal)/' coverage.out \
+          grep -E '^github.com/qualithm/trace-query-syntax/(traceql|tempopb|internal)/' coverage.out \
             | grep -v '\.y\.go:' >> coverage.upstream.out || true
       # A reused push to main uploads this report instead of re-running the
       # tests, so record it under the tree it covers (qualithm/pm#3012).
