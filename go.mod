@@ -1,3 +1,4 @@
+// Deprecated: renamed to github.com/qualithm/trace-query-syntax.
 module github.com/qualithm/traceql-syntax
 
 go 1.26.4
