@@ -37,7 +37,7 @@
 set -euo pipefail
 
 TEMPO_VERSION="${1:-v1.5.1-0.20260521222423-9f50627757b1}"
-MODULE_PATH="github.com/qualithm/traceql-syntax"
+MODULE_PATH="github.com/qualithm/trace-query-syntax"
 
 repo_root="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$repo_root"

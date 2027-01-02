@@ -4,7 +4,7 @@ import (
 	"math"
 	"time"
 
-	"github.com/qualithm/traceql-syntax/tempopb"
+	"github.com/qualithm/trace-query-syntax/tempopb"
 	"go.opentelemetry.io/otel"
 )
 

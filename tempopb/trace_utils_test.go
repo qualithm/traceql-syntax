@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	v1 "github.com/qualithm/traceql-syntax/tempopb/trace/v1"
+	v1 "github.com/qualithm/trace-query-syntax/tempopb/trace/v1"
 	"github.com/stretchr/testify/assert"
 )
 
