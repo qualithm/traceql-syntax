@@ -12,7 +12,7 @@ import (
 	"unsafe"
 
 	"github.com/cespare/xxhash/v2"
-	"github.com/qualithm/traceql-syntax/internal/regexp"
+	"github.com/qualithm/trace-query-syntax/internal/regexp"
 )
 
 type Element interface {

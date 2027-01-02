@@ -10,9 +10,9 @@ import (
 	"go.opentelemetry.io/otel/attribute"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/qualithm/traceql-syntax/tempopb"
-	common_v1 "github.com/qualithm/traceql-syntax/tempopb/common/v1"
-	"github.com/qualithm/traceql-syntax/internal/util"
+	"github.com/qualithm/trace-query-syntax/tempopb"
+	common_v1 "github.com/qualithm/trace-query-syntax/tempopb/common/v1"
+	"github.com/qualithm/trace-query-syntax/internal/util"
 )
 
 const (

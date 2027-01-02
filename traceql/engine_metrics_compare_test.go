@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/qualithm/traceql-syntax/tempopb"
+	"github.com/qualithm/trace-query-syntax/tempopb"
 	"github.com/stretchr/testify/require"
 )
 

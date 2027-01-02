@@ -5,8 +5,8 @@ import (
 	"math/rand"
 	"time"
 
-	"github.com/qualithm/traceql-syntax/tempopb"
-	v1 "github.com/qualithm/traceql-syntax/tempopb/common/v1"
+	"github.com/qualithm/trace-query-syntax/tempopb"
+	v1 "github.com/qualithm/trace-query-syntax/tempopb/common/v1"
 )
 
 // generateFakeSearchResponse creates a fake SearchResponse with a chance defined by given probability.
