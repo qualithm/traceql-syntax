@@ -1,8 +1,8 @@
-# TraceQL Syntax
+# Trace Query Syntax
 
-[![CI](https://github.com/qualithm/traceql-syntax/actions/workflows/ci.yaml/badge.svg)](https://github.com/qualithm/traceql-syntax/actions/workflows/ci.yaml)
-[![codecov](https://codecov.io/gh/qualithm/traceql-syntax/graph/badge.svg)](https://codecov.io/gh/qualithm/traceql-syntax)
-[![Go Reference](https://pkg.go.dev/badge/github.com/qualithm/traceql-syntax.svg)](https://pkg.go.dev/github.com/qualithm/traceql-syntax)
+[![CI](https://github.com/qualithm/trace-query-syntax/actions/workflows/ci.yaml/badge.svg)](https://github.com/qualithm/trace-query-syntax/actions/workflows/ci.yaml)
+[![codecov](https://codecov.io/gh/qualithm/trace-query-syntax/graph/badge.svg)](https://codecov.io/gh/qualithm/trace-query-syntax)
+[![Go Reference](https://pkg.go.dev/badge/github.com/qualithm/trace-query-syntax.svg)](https://pkg.go.dev/github.com/qualithm/trace-query-syntax)
 
 Standalone Go parser and AST for [Grafana Tempo](https://github.com/grafana/tempo)'s TraceQL. Lifts
 the upstream `traceql` package (and the `tempopb` message types it needs) out of `grafana/tempo`
@@ -12,13 +12,13 @@ metrics) stripped away.
 ## Installation
 
 ```bash
-go get github.com/qualithm/traceql-syntax
+go get github.com/qualithm/trace-query-syntax
 ```
 
 ## Usage
 
 ```go
-import "github.com/qualithm/traceql-syntax/traceql"
+import "github.com/qualithm/trace-query-syntax/traceql"
 
 root, err := traceql.Parse(`{ span.http.status_code >= 500 } | count() > 1`)
 if err != nil {

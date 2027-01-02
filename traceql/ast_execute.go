@@ -6,7 +6,7 @@ import (
 	"math"
 	"strings"
 
-	"github.com/qualithm/traceql-syntax/internal/regexp"
+	"github.com/qualithm/trace-query-syntax/internal/regexp"
 )
 
 var errSpansetOperationMultiple = errors.New("spanset operators are not supported for multiple spansets per trace. consider using coalesce()")

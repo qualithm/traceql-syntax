@@ -15,8 +15,8 @@ import (
 	proto "github.com/gogo/protobuf/proto"
 	_ "github.com/gogo/protobuf/types"
 	github_com_gogo_protobuf_types "github.com/gogo/protobuf/types"
-	v1 "github.com/qualithm/traceql-syntax/tempopb/common/v1"
-	v11 "github.com/qualithm/traceql-syntax/tempopb/trace/v1"
+	v1 "github.com/qualithm/trace-query-syntax/tempopb/common/v1"
+	v11 "github.com/qualithm/trace-query-syntax/tempopb/trace/v1"
 )
 
 // Reference imports to suppress errors if they are not otherwise used.

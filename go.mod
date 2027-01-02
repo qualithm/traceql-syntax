@@ -1,4 +1,4 @@
-module github.com/qualithm/traceql-syntax
+module github.com/qualithm/trace-query-syntax
 
 go 1.26.4
 

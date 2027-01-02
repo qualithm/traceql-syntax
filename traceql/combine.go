@@ -7,8 +7,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/qualithm/traceql-syntax/tempopb"
-	"github.com/qualithm/traceql-syntax/internal/util"
+	"github.com/qualithm/trace-query-syntax/tempopb"
+	"github.com/qualithm/trace-query-syntax/internal/util"
 )
 
 type MetadataCombiner interface {

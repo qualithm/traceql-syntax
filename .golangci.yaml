@@ -52,7 +52,7 @@ formatters:
   settings:
     goimports:
       local-prefixes:
-        - github.com/qualithm/traceql-syntax
+        - github.com/qualithm/trace-query-syntax
   exclusions:
     paths:
       - "traceql/"

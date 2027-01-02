@@ -1,6 +1,6 @@
 version: 2
 
-project_name: traceql-syntax
+project_name: trace-query-syntax
 
 before:
   hooks:
@@ -43,7 +43,7 @@ changelog:
 release:
   github:
     owner: qualithm
-    name: traceql-syntax
+    name: trace-query-syntax
   draft: false
   prerelease: auto
   mode: replace

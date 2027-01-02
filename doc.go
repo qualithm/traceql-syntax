@@ -4,7 +4,7 @@
 //
 // Use the traceql sub-package to parse and inspect TraceQL expressions:
 //
-//	import "github.com/qualithm/traceql-syntax/traceql"
+//	import "github.com/qualithm/trace-query-syntax/traceql"
 //
 //	root, err := traceql.Parse(`{ span.http.status_code >= 500 } | count() > 1`)
 //	if err != nil {
